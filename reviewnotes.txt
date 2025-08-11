@@ -1,0 +1,11 @@
+[Finding 1] Hardcoded password
+  - Risk: Attackers can guess or leak credentials easily.
+  - Fix: Store passwords in environment variables or config files and hash them.
+
+[Finding 2] eval() with user input
+  - Risk: Remote Code Execution.
+  - Fix: Avoid eval(), parse inputs safely or use a whitelist of commands.
+
+[Finding 3] pickle.load() on untrusted files
+  - Risk: Code execution during deserialization.
+  - Fix: Use safer formats like JSON.
